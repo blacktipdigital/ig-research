@@ -1,0 +1,16 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Personal data created when you use the app
+data/
+notes/
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.tmp
+.DS_Store

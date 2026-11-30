@@ -1,0 +1,79 @@
+[
+  {
+    "inputUrl": "https://www.instagram.com/alyssa_demo/reels/",
+    "id": "3878214465754444469",
+    "type": "Video",
+    "shortCode": "AbC123xyz_1",
+    "caption": "The @sephora savings event is finally here!! #SephoraPartner Use code: SPRINGSALE",
+    "hashtags": ["SephoraPartner", "Sephora"],
+    "mentions": ["sephora"],
+    "url": "https://www.instagram.com/p/AbC123xyz_1/",
+    "commentsCount": 21,
+    "firstComment": "love it",
+    "latestComments": [
+      {"id": "1", "text": "love it", "ownerUsername": "kyra", "likesCount": 4, "timestamp": "2026-05-04T22:00:00.000Z"},
+      {"id": "2", "text": "Where is that dress from?", "ownerUsername": "dee", "likesCount": 19, "timestamp": "2026-05-04T22:30:00.000Z"}
+    ],
+    "displayUrl": "https://example.invalid/thumb1.jpg",
+    "videoUrl": "https://example.invalid/video1.mp4",
+    "likesCount": 286,
+    "videoViewCount": 4073,
+    "videoPlayCount": 10977,
+    "timestamp": "2026-05-04T21:05:19.000Z",
+    "ownerFullName": "Alyssa Demo",
+    "ownerUsername": "Alyssa_Demo",
+    "productType": "clips",
+    "videoDuration": 51.151,
+    "paidPartnership": true,
+    "sponsors": [{"id": "23818608", "username": "sephora"}],
+    "musicInfo": {"artist_name": "alyssa_demo", "song_name": "Original audio", "uses_original_audio": true},
+    "isCommentsDisabled": false
+  },
+  {
+    "id": "3878214465754444470",
+    "type": "Video",
+    "shortCode": "AbC123xyz_2",
+    "caption": "No play count on this one",
+    "hashtags": [],
+    "commentsCount": 5,
+    "latestComments": [],
+    "displayUrl": "https://example.invalid/thumb2.jpg",
+    "videoUrl": "https://example.invalid/video2.mp4",
+    "likesCount": -1,
+    "videoViewCount": 2000,
+    "timestamp": "2026-05-06T10:00:00.000Z",
+    "ownerFullName": "Alyssa Demo",
+    "ownerUsername": "alyssa_demo",
+    "videoDuration": 22.0,
+    "paidPartnership": false,
+    "sponsors": [],
+    "musicInfo": null
+  },
+  {
+    "id": "3878214465754444471",
+    "type": "Video",
+    "shortCode": "AbC123xyz_3",
+    "caption": "Zero views edge case",
+    "hashtags": ["edge"],
+    "commentsCount": 0,
+    "latestComments": [],
+    "displayUrl": null,
+    "videoUrl": null,
+    "likesCount": 0,
+    "videoViewCount": 0,
+    "videoPlayCount": 0,
+    "timestamp": "2026-05-08T10:00:00.000Z",
+    "ownerUsername": "alyssa_demo",
+    "videoDuration": 9.5,
+    "paidPartnership": false,
+    "sponsors": []
+  },
+  {
+    "error": "not_found",
+    "errorDescription": "Restricted page"
+  },
+  {
+    "caption": "Item without a shortCode is skipped",
+    "ownerUsername": "alyssa_demo"
+  }
+]

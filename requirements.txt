@@ -1,0 +1,5 @@
+# Installed automatically by start-windows.bat / start-mac.command
+faster-whisper>=1.1      # local speech-to-text (free, runs on your computer)
+imageio-ffmpeg>=0.5      # bundled ffmpeg for audio + cut detection
+anthropic>=1.0           # Claude API for AI breakdowns (optional key)
+certifi                  # trusted certificates for secure connections (needed on Macs)
